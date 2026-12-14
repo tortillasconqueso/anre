@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Esquemas de gestión de contenidos</title>
+<meta name="claude:search" content="Hoja de estudio visual con esquemas y definiciones de gestión de contenidos y programación televisiva. Incluye métricas de audiencia como rating y share, audimetría, historia de la programación, estrategias y efectos de programación, tipos de contenidos y gestión de canales digitales. Parece una chuleta ilustrada con diagramas de bloques, parrillas y gráficos pequeños.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#15171b;--mute:#5b5f66;--panel:#f2f1ed;--line:#dedcd5;--red:#d92b23;--teal:#0f7479;--weak:#d8d6ce;--weakink:#3d4046}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#121417;--ink:#ecebe7;--mute:#a4a8ae;--panel:#1c1f24;--line:#30343a;--red:#ff5a4f;--teal:#3fb7bd;--weak:#3b4047;--weakink:#d0d2d5}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#121417;--ink:#ecebe7;--mute:#a4a8ae;--panel:#1c1f24;--line:#30343a;--red:#ff5a4f;--teal:#3fb7bd;--weak:#3b4047;--weakink:#d0d2d5}
+.day{position:relative;height:30px;background:var(--panel);border-radius:5px;margin:4px 0}
+.day i{position:absolute;top:0;bottom:0;border-radius:5px}
+.drow{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.pgrid{display:grid;grid-template-columns:6.8em repeat(7,minmax(0,1fr));gap:3px;font-size:12px;font-weight:600;text-align:center}
+.pgrid span{padding:7px 2px;border-radius:4px;overflow-wrap:anywhere}
+.pgrid .h{background:none;color:var(--mute)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:8px 0 6px}
+.flow div{flex:1 1 170px;border-radius:10px;padding:12px;font-size:14px}
+.flow b{display:block;font:700 16px Archivo,Inter,sans-serif;margin-bottom:4px}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin-bottom:8px}
+h3{font-size:19px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 10px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--panel)}
+.lead{color:var(--mute);max-width:70ch;margin-bottom:22px}
+nav.scroll{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ink);display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:6}
+nav a{flex:none;color:var(--bg);text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:600;font-size:14px}
+nav a:hover,nav a:focus-visible{background:var(--red);outline:none}
+html{scroll-padding-top:72px}
+.scroll{overflow-x:auto}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
+.two{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px}
+.alt .card{background:var(--bg)}
+.card p{font-size:15px;margin:0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--panel);color:var(--mute);margin-bottom:8px}
+.k{color:var(--red);font-weight:700}
+.t{color:var(--teal);font-weight:700}
+.note{font-size:13px;color:var(--mute)}
+.formula{font-family:Archivo,sans-serif;font-weight:700;font-size:20px;margin:6px 0}
+/* hero */
+.hero{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:center}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:5px;max-width:520px}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--weak)}
+.dots i.r{background:var(--teal)}.dots i.p{background:var(--red)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:12px}
+.legend span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.big{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}
+.big b{display:block;font:800 44px/1 Archivo,sans-serif}
+.big b.k{color:var(--red)}
+/* parrilla blocks */
+.strip{display:flex;gap:3px;margin:10px 0 8px;flex-wrap:nowrap}
+.strip span{flex:1;padding:8px 4px;border-radius:5px;font-size:12px;font-weight:600;text-align:center;line-height:1.2;overflow-wrap:anywhere}
+.f{background:var(--ink);color:var(--bg)}.d{background:var(--weak);color:var(--weakink)}.n{background:var(--red);color:#fff}.x{background:var(--teal);color:#fff}
+.arrow{color:var(--red);font-weight:800}
+/* steps */
+.steps{display:flex;flex-wrap:wrap;gap:8px;counter-reset:s;margin:6px 0 18px}
+.steps div{flex:1 1 150px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:14px;position:relative}
+.steps div b{display:block;font-family:Archivo,sans-serif;font-size:15px;margin-bottom:3px}
+.steps div::before{counter-increment:s;content:counter(s);position:absolute;top:-10px;left:10px;background:var(--red);color:#fff;font:700 12px/20px Archivo;width:20px;text-align:center;border-radius:50%}
+/* timeline */
+.tl{border-left:3px solid var(--red);margin-left:8px;padding-left:18px}
+.tl div{position:relative;margin-bottom:12px;font-size:15px}
+.tl div::before{content:"";position:absolute;left:-26px;top:5px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--red)}
+.tl b{font-family:Archivo,sans-serif;font-size:17px;margin-right:6px}
+/* tables */
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Archivo,sans-serif;font-size:14px;background:var(--panel)}
+.alt th{background:var(--bg)}
+svg text{font:600 11px Inter,sans-serif;fill:var(--mute)}
+.mini{width:100%;height:auto;display:block;margin:8px 0}
+.pair{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.vs{font:800 13px Archivo;color:var(--red);margin:2px 0 4px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;font-weight:600;color:var(--mute)}.stack td:empty{display:none}.strip span{font-size:11px;padding:7px 2px}}
+</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1"></head><body><header class="band"><div class="wrap hero">
+  <div>
+    <h1>Gestión de contenidos en esquemas</h1>
+    <p class="lead" style="margin-top:14px">Conceptos de las lecturas de la asignatura con su definición y un gráfico para recordarlos. Va ordenado como el programa: audiencia, programación, estrategias, tipos de contenido y canales digitales.</p>
+    <div class="big">
+      <div><b class="k">10 %</b>rating<br><span class="note">AM / audiencia potencial</span></div>
+      <div><b>25 %</b>share<br><span class="note">AM / audiencia real</span></div>
+    </div>
+  </div>
+  <div>
+    <div class="dots" id="dots" aria-label="Cien puntos: sesenta no ven la televisión, treinta ven otra cadena y diez ven el programa"><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="p"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
+    <div class="legend">
+      <span style="--c:var(--weak)">60 no ven la tele</span>
+      <span style="--c:var(--teal)">30 ven otra cadena</span>
+      <span style="--c:var(--red)">10 ven el programa</span>
+    </div>
+    <p class="note" style="margin-top:8px">Ejemplo inventado con 100 personas con televisión (audiencia potencial). Están viendo la tele 40 (audiencia real) y nuestro programa tiene una audiencia media de 10.</p>
+  </div>
+</div></header>
+
+<nav class="scroll">
+  <a href="#audiencia">Audiencia</a><a href="#audimetria">Audimetría</a><a href="#historia">Historia</a><a href="#programador">Programador</a><a href="#tiempo">Tiempo y parrilla</a><a href="#tematicos">Canales temáticos</a><a href="#estrategias">Estrategias</a><a href="#efectos">Efectos</a><a href="#streaming">Streaming</a><a href="#contenidos">Contenidos</a><a href="#digital">Canales digitales</a>
+</nav>
+
+<!-- AUDIENCIA -->
+<section class="band alt" id="audiencia"><div class="wrap">
+  <h2>Métricas de audiencia</h2>
+  <p class="lead">La audiencia es la parte de la población expuesta a un contenido durante un tiempo. Se expresa en individuos (reach y audiencia media) o en porcentaje (rating y share).</p>
+
+  <div class="two">
+    <div class="card">
+      <span class="tag">Reach frente a audiencia media</span>
+      <h3>Cinco espectadores en un programa de 60 minutos</h3>
+      <svg class="mini" id="reach" viewBox="0 0 400 190" role="img" aria-label="Barras de tiempo de cinco espectadores"><text x="0" y="29">Persona 1</text><rect x="70" y="14" width="320" height="20" rx="3" fill="var(--panel)"></rect><rect x="70" y="14" width="320" height="20" rx="3" fill="var(--red)"></rect><text x="74" y="28" style="fill:#fff">60 min</text><text x="0" y="59">Persona 2</text><rect x="70" y="44" width="320" height="20" rx="3" fill="var(--panel)"></rect><rect x="70" y="44" width="160" height="20" rx="3" fill="var(--red)"></rect><text x="74" y="58" style="fill:#fff">30 min</text><text x="0" y="89">Persona 3</text><rect x="70" y="74" width="320" height="20" rx="3" fill="var(--panel)"></rect><rect x="176.66666666666666" y="74" width="213.33333333333331" height="20" rx="3" fill="var(--red)"></rect><text x="180.66666666666666" y="88" style="fill:#fff">40 min</text><text x="0" y="119">Persona 4</text><rect x="70" y="104" width="320" height="20" rx="3" fill="var(--panel)"></rect><rect x="310" y="104" width="80" height="20" rx="3" fill="var(--red)"></rect><text x="314" y="118" style="fill:#fff">15 min</text><text x="0" y="149">Persona 5</text><rect x="70" y="134" width="320" height="20" rx="3" fill="var(--panel)"></rect><rect x="123.33333333333333" y="134" width="80" height="20" rx="3" fill="var(--red)"></rect><text x="127.33333333333333" y="148" style="fill:#fff">15 min</text><text x="70" y="182">min 0</text><text x="358" y="182">min 60</text></svg>
+      <div class="big" id="reachfig" style="margin-top:4px"><div><b>5</b>reach</div><div><b class="k">2,7</b>audiencia media<br><span class="note">160 min / 60</span></div><div><b>53,3 %</b>fidelidad media<br><span class="note">AM / reach</span></div></div>
+      <p class="note" style="margin-top:10px">Ejemplo inventado. El reach cuenta a todo el que vio al menos 1 minuto. La audiencia media pondera por el tiempo que vio cada uno.</p>
+    </div>
+    <div class="grid" style="grid-template-columns:1fr" id="metrics"><div class="card"><h3>Rating</h3><p class="formula">(AM / AP) × 100</p><p>Porcentaje de la audiencia potencial (todos los que tienen tele) que ve el programa. Mide el tamaño de la audiencia.</p></div><div class="card"><h3>Share o cuota de pantalla</h3><p class="formula">(AM / AR) × 100</p><p>Porcentaje de los que están viendo la tele en ese momento que eligen el programa. Compara con la competencia y marca el liderazgo. Su variante clave es el share comercial (del target comercial).</p></div><div class="card"><h3>Cobertura</h3><p class="formula">reach en %</p><p>La audiencia acumulada expresada en porcentaje sobre la audiencia potencial.</p></div><div class="card"><h3>Maud</h3><p class="formula">minutos / día</p><p>Media de minutos diarios que consume cada individuo.</p></div><div class="card"><h3>Perfil de público</h3><p class="formula">% por variable</p><p>Cómo es la audiencia media según edad, sexo, región, etc.</p></div><div class="card"><h3>Minuto de oro</h3><p class="formula">el más visto</p><p>El minuto en el que más personas están viendo. TTV es el total televisión.</p></div><p class="note">Otros conceptos publicitarios: GRP (impactos brutos), CPM (coste por mil) y CPI (coste por impacto). Ojo: el reach no es el minuto más visto.</p></div>
+  </div>
+
+  <h3 style="margin-top:30px">Afinidad</h3>
+  <div class="two">
+    <div class="card">
+      <p class="formula">(rating del target / rating total) × 100</p>
+      <p>Mide lo cerca que está un canal o programa de un tipo de público. <span class="k">100 o más</span> significa que el target es afín. Cuanto más alto, más afín.</p>
+    </div>
+    <div class="card" id="afin"><span class="tag">Ejemplo inventado</span><h3>Rating de un programa por target</h3><div style="margin:10px 0"><div style="display:flex;justify-content:space-between;font-size:14px"><span>Jóvenes 13-24 (rating 12)</span><b class="k">150</b></div><div style="background:var(--panel);border-radius:4px;height:12px"><div style="width:93.75%;height:12px;border-radius:4px;background:var(--red)"></div></div></div><div style="margin:10px 0"><div style="display:flex;justify-content:space-between;font-size:14px"><span>Total individuos (rating 8)</span><b class="k">100</b></div><div style="background:var(--panel);border-radius:4px;height:12px"><div style="width:62.5%;height:12px;border-radius:4px;background:var(--red)"></div></div></div><div style="margin:10px 0"><div style="display:flex;justify-content:space-between;font-size:14px"><span>Mayores 65+ (rating 5)</span><b class="">63</b></div><div style="background:var(--panel);border-radius:4px;height:12px"><div style="width:39.375%;height:12px;border-radius:4px;background:var(--weak)"></div></div></div><p class="note">Los jóvenes son afines (150). Los mayores no (63).</p></div>
+  </div>
+</div></section>
+
+<!-- AUDIMETRIA -->
+<section class="band" id="audimetria"><div class="wrap">
+  <h2>Cómo se mide la audiencia</h2>
+  <p class="lead">Hay cuatro fórmulas de estudio. La audimetría es la más usada en televisión y siempre trabaja con una muestra, nunca con el total.</p>
+  <div class="grid" id="methods"><div class="card"><span class="tag">Precisión: Baja</span><h3>Cuestionario de recuerdo</h3><div style="display:flex;gap:3px;margin:6px 0 10px"><i style="flex:1;height:6px;border-radius:3px;background:var(--red)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--panel)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--panel)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--panel)"></i></div><p>Encuesta sobre lo que se consumió, normalmente el día anterior. Lo usa el EGM (AIMC) en tres oleadas al año, y el Barómetro OTT de Geca en cuatro. Muestra grande pero poco precisa.</p></div><div class="card"><span class="tag">Precisión: Media</span><h3>Diario de medios</h3><div style="display:flex;gap:3px;margin:6px 0 10px"><i style="flex:1;height:6px;border-radius:3px;background:var(--red)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--red)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--panel)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--panel)"></i></div><p>El encuestado apunta cada día lo que consume, por bloques horarios, durante varias semanas. Reduce el problema del recuerdo. Está en desuso.</p></div><div class="card"><span class="tag">Precisión: Contraste</span><h3>Coincidentales telefónicos</h3><div style="display:flex;gap:3px;margin:6px 0 10px"><i style="flex:1;height:6px;border-radius:3px;background:var(--red)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--red)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--panel)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--panel)"></i></div><p>Llamada para saber qué se está viendo en ese momento. Se combina con otros sistemas para comprobar los datos automáticos.</p></div><div class="card"><span class="tag">Precisión: Alta</span><h3>Audimetría</h3><div style="display:flex;gap:3px;margin:6px 0 10px"><i style="flex:1;height:6px;border-radius:3px;background:var(--red)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--red)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--red)"></i><i style="flex:1;height:6px;border-radius:3px;background:var(--red)"></i></div><p>Sistema informatizado que registra el visionado. En TV siempre con muestra. Las plataformas tienen datos propios pero no son públicos, por eso se usan cuestionarios.</p></div></div>
+
+  <h3 style="margin-top:34px">El recorrido de un dato de audimetría</h3>
+  <div class="steps">
+    <div><b>Panel</b>Unos 6.000 hogares en España. Se renueva un 25 % al año, así que entero cada 4 años. Reparto aproporcional: más audímetros donde hay canales autonómicos.</div>
+    <div><b>Audímetro (people meter)</b>Cada miembro del hogar pulsa su botón al ver la tele. Los invitados indican edad y sexo. Usa AMS: compara el sonido con lo emitido.</div>
+    <div><b>Registro 24 h</b>Minuto a minuto, de todos los movimientos ante el televisor.</div>
+    <div><b>Envío 02:30</b>De madrugada manda los datos por conexión móvil a Fifty5Blue, que los procesa.</div>
+    <div><b>Clientes</b>Cadenas y centrales de medios los analizan por franja, programa, target o región.</div>
+    <div><b>Marketing de la cadena</b>Los reelabora y a veces minuta el programa para ver qué contenidos funcionan.</div>
+  </div>
+  <p class="note">Individuos medidos: personas de 4 o más años en hogares con televisión. Hogar: personas que viven juntas y comparten gastos.</p>
+
+  <h3 style="margin-top:30px">Medición crossmedia</h3>
+  <p class="lead">El audímetro clásico solo ve el televisor. Para el consumo bajo demanda y en otras pantallas Fifty5Blue usa dos aparatos más.</p>
+  <div class="grid" id="meters"><div class="card"><span class="tag">En el televisor</span><h3>People meter</h3><p>Registra el uso del televisor y sus aparatos (consolas, grabadores, apps de smart TV). Tecnología AMS.</p></div><div class="card"><span class="tag">En el router del hogar</span><h3>Focal meter</h3><p>Mide la tele y el vídeo online de cualquier dispositivo conectado a ese router. Necesita que el contenido lleve una etiqueta digital.</p></div><div class="card"><span class="tag">Software en el dispositivo</span><h3>Realitymeter</h3><p>Audímetro virtual. Mide el móvil con cualquier conexión o router y registra toda la actividad del aparato, incluidas las apps.</p></div></div>
+
+  <h3 style="margin-top:30px">Directo y diferido</h3>
+  <div class="card">
+    <svg class="mini" viewBox="0 0 600 120" role="img" aria-label="Línea de tiempo desde la emisión hasta siete días después">
+      <line x1="30" y1="60" x2="580" y2="60" stroke="var(--line)" stroke-width="3"></line>
+      <rect x="30" y="44" width="14" height="32" rx="3" fill="var(--red)"></rect>
+      <rect x="50" y="48" width="80" height="24" rx="4" fill="var(--teal)"></rect>
+      <rect x="136" y="48" width="444" height="24" rx="4" fill="var(--weak)"></rect>
+      <text x="30" y="98">Emisión</text><text x="30" y="32" style="fill:var(--red)">Lineal</text>
+      <text x="56" y="32" style="fill:var(--teal)">VOSDAL</text><text x="56" y="98">mismo día</text>
+      <text x="300" y="32">ADE (diferido)</text><text x="520" y="98">7 días</text>
+    </svg>
+    <p><span class="k">Lineal:</span> ve el contenido en directo. <span class="t">VOSDAL</span> (Viewed On Same Day As Live): lo ve en diferido el mismo día. <b>ADE</b>: audiencia diferida, se cuenta hasta 7 días después. <b>ADV</b>: audiencia diferida en horario de visionado. El time-shifting es ver un contenido en un momento distinto al de su emisión.</p>
+  </div>
+</div></section>
+
+<!-- HISTORIA -->
+<section class="band alt" id="historia"><div class="wrap">
+  <h2>Historia de la programación</h2>
+  <p class="lead">De la televisión de Estado sin competencia a la televisión a la carta y personalizada.</p>
+  <div class="two">
+    <div>
+      <h3>Hitos en España</h3>
+      <div class="tl" id="tl"><div><b>1956</b>Empieza el servicio regular de TVE en Madrid. Al principio es una "radio con imágenes".</div><div><b>1966</b>Emisiones regulares del segundo canal (UHF).</div><div><b>1988</b>Ley de la televisión privada.</div><div><b>1989-90</b>Licencias para Antena 3, Telecinco y Canal Plus (de pago). Emiten desde 1990: empieza la neotelevisión.</div><div><b>Años 90</b>Digitalización de la producción y la distribución: satélite, cable y TDT.</div><div><b>2005</b>Nuevas licencias analógicas y de TDT.</div><div><b>2009</b>TDT de pago y autorización de fusiones entre operadores.</div><div><b>2010</b>Apagón analógico. TVE deja la publicidad.</div><div><b>2022</b>Ley General de Comunicación Audiovisual: regula también plataformas e influencers relevantes.</div></div>
+    </div>
+    <div>
+      <h3>Dos modelos desde los años 50</h3>
+      <div class="scroll"><table class="stack">
+        <thead><tr><th></th><th>Estados Unidos</th><th>Europa</th></tr></thead>
+        <tbody>
+          <tr><td data-l="">Control</td><td data-l="Estados Unidos">Privado, comercial</td><td data-l="Europa">Estado, monopolio público</td></tr>
+          <tr><td data-l="">Estructura</td><td data-l="Estados Unidos"><i>Networks</i>: red de estaciones locales</td><td data-l="Europa">Canal centralizado todo el día</td></tr>
+          <tr><td data-l="">Financiación</td><td data-l="Estados Unidos">Publicidad</td><td data-l="Europa">Presupuesto, canon o publicidad (en España nunca hubo canon)</td></tr>
+          <tr><td data-l="">Programación</td><td data-l="Estados Unidos">La network controla el prime time y las estaciones el day time. Después, venta en <i>syndication</i></td><td data-l="Europa">Centralizada, desconexiones regionales excepcionales</td></tr>
+        </tbody>
+      </table></div>
+      <h3 style="margin-top:26px">Paleotelevisión y neotelevisión (Cortés, 1999)</h3>
+      <div class="scroll"><table class="stack">
+        <thead><tr><th>Paleotelevisión</th><th>Neotelevisión</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Paleotelevisión">Programas</td><td data-l="Neotelevisión">Productos</td></tr>
+          <tr><td data-l="Paleotelevisión">Espectadores</td><td data-l="Neotelevisión">Audiencia (targets)</td></tr>
+          <tr><td data-l="Paleotelevisión">Programas sueltos en la parrilla</td><td data-l="Neotelevisión">Programación sinérgica (flujo)</td></tr>
+          <tr><td data-l="Paleotelevisión">Monopolio público, sin competencia</td><td data-l="Neotelevisión">Públicas y privadas en competencia</td></tr>
+          <tr><td data-l="Paleotelevisión">Las citas de la tele marcan la vida del espectador</td><td data-l="Neotelevisión">La parrilla sigue el ritmo de vida de la audiencia, por franjas</td></tr>
+          <tr><td data-l="Paleotelevisión">Publicidad entre programas</td><td data-l="Neotelevisión">Publicidad dentro de los programas</td></tr>
+          <tr><td data-l="Paleotelevisión">Broadcasting</td><td data-l="Neotelevisión">Del broadcasting al narrowcasting</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+  <h3 style="margin-top:30px">Hacia dónde va el modelo</h3>
+  <div class="strip" style="max-width:900px">
+    <span class="d">Broadcasting<br>masas</span><span class="d">Narrowcasting<br>nichos, temáticos</span><span class="x">TV a la carta<br>multiplataforma</span><span class="n">TV personalizada<br>con IA</span>
+  </div>
+  <div class="grid" style="margin-top:16px">
+    <div class="card"><span class="tag">Raymond Williams</span><h3>Teoría del flujo</h3><p>La programación deja de ser una suma de programas autónomos y pasa a ser un flujo planificado de contenidos. Se construye sobre el programa principal del prime time y se acumula público desde el inicio del flujo.</p></div>
+    <div class="card"><span class="tag">Neotelevisión</span><h3>Definición de Cortés</h3><p>Oferta de televisiones públicas y privadas en competencia comercial, financiadas sobre todo por publicidad, que se guían por el consumo de la audiencia y su análisis.</p></div>
+    <div class="card"><span class="tag">Hoy</span><h3>El programa como marca</h3><p>La audiencia es fiel a programas concretos, no a canales ni plataformas. Las plataformas funcionan como hubs que empaquetan catálogos ajenos (bundling).</p></div>
+    <div class="card"><span class="tag">Desregulación</span><h3>Años 80</h3><p>Liberalización del sector para dejar entrar a la iniciativa privada mediante reformas legales. El Estado sigue controlando cuántas licencias da, a quién y cómo.</p></div>
+  </div>
+</div></section>
+
+<!-- PROGRAMADOR -->
+<section class="band" id="programador"><div class="wrap">
+  <h2>Funciones del departamento de programación</h2>
+  <p class="lead">El programador de televisión se ha convertido en un gestor de contenidos responsable de la oferta en todas las plataformas.</p>
+  <div class="grid" id="funcs"><div class="card"><h3>Fijar el target</h3><p>Según franja, canal o plataforma, incluida la portada del streaming. Targets principales y secundarios.</p></div><div class="card"><h3>Evaluar el potencial comercial</h3><p>De cada contenido.</p></div><div class="card"><h3>Coordinarse con contenidos y producción</h3><p>Para decidir qué se ofrece.</p></div><div class="card"><h3>Diseñar la parrilla lineal</h3><p>Identificable, coherente con la imagen del canal, distinta de la competencia, legal (protección infantil) y respetando los derechos (pases, caducidad).</p></div><div class="card"><h3>Asegurar la emisión</h3><p>Que la parrilla planificada se emita bien.</p></div><div class="card"><h3>Diseñar la oferta bajo demanda</h3><p>Estrenos coordinados entre canales y plataformas, y portadas según usuario, hora y dispositivo.</p></div><div class="card"><h3>Buscar contenidos</h3><p>Comprar contenidos y formatos (mercados MIP) o producirlos.</p></div><div class="card"><h3>Evaluar la audiencia</h3><p>Analizar los resultados.</p></div><div class="card"><h3>Colaborar con marketing</h3><p>Autopromoción: hay que vender la programación para crear expectativas.</p></div><div class="card"><h3>Colaborar con la dirección comercial</h3><p>Pauta publicitaria y empaginación, también en bajo demanda y smart TV.</p></div><div class="card"><h3>Supervisar el presupuesto</h3><p>De programación.</p></div></div>
+
+  <h3 style="margin-top:34px">Quién decide la oferta</h3>
+  <p class="lead">El programador es el máximo responsable de la oferta y de cómo se ofrece. Define las estrategias y autoriza cualquier cambio. La responsabilidad se puede repartir hasta en tres personas.</p>
+  <div class="flow">
+    <div class="f"><b>Director general de contenidos</b>El puesto más alto.</div>
+    <div class="x"><b>Director de programación</b>Diseña la oferta.</div>
+    <div class="d"><b>Director de antena o emisiones</b>Se asegura de que se emite lo planificado.</div>
+  </div>
+
+  <h3 style="margin-top:34px">Cómo se construye una oferta</h3>
+  <div class="flow">
+    <div class="f"><b>1. Filosofía</b>Identidad (quién es el canal) + misión (qué quiere conseguir y cómo). Depende de la plataforma y permanece en el tiempo.</div>
+    <div class="x"><b>2. Línea editorial</b>Lo específico que define al canal. Se ve en la programación.</div>
+    <div class="n"><b>3. Imagen o look</b>La marca: mosca (logo), voz y color corporativos, cortinillas.</div>
+    <div class="d"><b>4. Posicionamiento</b>El lugar del canal dentro de su grupo y frente a la competencia. Se puede reforzar con un eslogan.</div>
+  </div>
+  <p class="note">Segmentación de la oferta: cada canal de un grupo tiene un perfil distinto y un target diferente, para que se complementen.</p>
+</div></section>
+
+<!-- TIEMPO Y PARRILLA -->
+<section class="band alt" id="tiempo"><div class="wrap">
+  <h2>El factor tiempo y la parrilla</h2>
+  <p class="lead">Programar es ordenar los programas en el tiempo teniendo en cuenta lo económico, el tiempo y la audiencia. En TV el resultado es la parrilla; en bajo demanda, el catálogo.</p>
+
+  <h3>Franjas del día televisivo</h3>
+  <div class="card">
+    <div id="franjas"><div class="drow"><span><b>Mañana</b><br><span class="note">7:00-14:00</span></span><div class="day"><i class="d" style="left:0%;width:29.166666666666668%"></i></div></div><div class="drow"><span><b>Access sobremesa</b><br><span class="note">14:00-15:00</span></span><div class="day"><i class="x" style="left:29.166666666666668%;width:4.166666666666666%"></i></div></div><div class="drow"><span><b>Sobremesa</b><br><span class="note">15:00-17:00</span></span><div class="day"><i class="n" style="left:33.33333333333333%;width:8.333333333333332%"></i></div></div><div class="drow"><span><b>Tarde</b><br><span class="note">17:00-20:00</span></span><div class="day"><i class="d" style="left:41.66666666666667%;width:12.5%"></i></div></div><div class="drow"><span><b>Access prime time</b><br><span class="note">20:00-21:00</span></span><div class="day"><i class="x" style="left:54.166666666666664%;width:4.166666666666666%"></i></div></div><div class="drow"><span><b>Prime time</b><br><span class="note">21:00-0:00</span></span><div class="day"><i class="n" style="left:58.333333333333336%;width:12.5%"></i></div></div><div class="drow"><span><b>Late night</b><br><span class="note">0:00-2:30</span></span><div class="day"><i class="f" style="left:70.83333333333334%;width:10.416666666666668%"></i></div></div><div class="drow"><span><b>Madrugada</b><br><span class="note">2:30-7:00</span></span><div class="day"><i class="d" style="left:81.25%;width:18.75%"></i></div></div><div class="drow"><span></span><div style="display:flex;justify-content:space-between" class="note"><span>7:00</span><span>14:00</span><span>21:00</span><span>7:00</span></div></div></div>
+    <p class="note" style="margin-top:10px">El día televisivo empieza a las 2:30, pero la parrilla empieza con la mañana. Para Fifty5Blue el prime time empieza a las 20:30; para la gestión de contenidos, a las 21:00. Los dos momentos de máxima audiencia son la sobremesa y el prime time.</p>
+  </div>
+
+  <div class="grid" style="margin-top:16px">
+    <div class="card"><span class="tag">Access</span><h3>Antes de la máxima audiencia</h3><p>Acumula audiencia para pasarla a la franja siguiente (lead-in). Programas breves, para todos, fáciles de seguir y autoconclusivos. Ej.: <i>Pasapalabra</i>.</p></div>
+    <div class="card"><span class="tag">Referencias temporales</span><h3>Estación, semana y día</h3><p>El año televisivo empieza en septiembre. En verano se consume menos, pero también tiene valor. La programación se diseña por semanas, de lunes a domingo.</p></div>
+    <div class="card"><span class="tag">TV lineal frente a streaming</span><h3>Estacionalidad</h3><p>El consumo lineal es estacional. El streaming lo es menos y se ve sobre todo en el tiempo libre. También influye cuándo se renuevan las suscripciones.</p></div>
+    <div class="card"><span class="tag">Protección de menores</span><h3>De 6:00 a 22:00</h3><p>Protección reforzada de lunes a viernes de 8:00 a 9:00 y de 17:00 a 20:00, y fines de semana y festivos de 9:00 a 12:00. Publicidad señalizada, edad recomendada, origen de producción (51 % europea). Publicidad: 144 min de 6:00 a 18:00 y 72 min de 18:00 a 24:00.</p></div>
+  </div>
+
+  <h3 style="margin-top:34px">Programación horizontal y vertical</h3>
+  <div class="card scroll">
+    <div class="pgrid" style="min-width:420px">
+      <span class="h"></span><span class="h">L</span><span class="h">M</span><span class="h">X</span><span class="h">J</span><span class="h">V</span><span class="h">S</span><span class="h">D</span>
+      <span class="h">Day time</span><span class="n">Magacín</span><span class="n">Magacín</span><span class="n">Magacín</span><span class="n">Magacín</span><span class="n">Magacín</span><span class="d">Cine</span><span class="d">Cine</span>
+      <span class="h">Informativo</span><span class="f">Noticias</span><span class="f">Noticias</span><span class="f">Noticias</span><span class="f">Noticias</span><span class="f">Noticias</span><span class="f">Noticias</span><span class="f">Noticias</span>
+      <span class="h">Prime time</span><span class="x">Serie</span><span class="d">Concurso</span><span class="x">Reality</span><span class="d">Cine</span><span class="x">Gala</span><span class="d">Cine</span><span class="x">Docuserie</span>
+    </div>
+    <p style="margin-top:12px"><span class="k">Horizontal:</span> la misma cita cada día (stripping, serialidad diaria). Fideliza mucho y aprovecha las economías de escala. Es la del day time. <span class="t">Vertical:</span> una cita distinta cada día (serialidad semanal). Es la del prime time, donde va el programa de más valor comercial. Los informativos son los pilares de la parrilla.</p>
+    <p class="note">Ejemplo inventado. Hoy el prime time se está horizontalizando de lunes a jueves con el programa puente, y la oferta distinta de cada día empieza más tarde, hacia las 23:00.</p>
+  </div>
+
+  <div class="two" style="margin-top:22px">
+    <div class="card">
+      <span class="tag">Fidelizar con la parrilla</span>
+      <h3>Técnicas para traspasar audiencia</h3>
+      <p>Sin pausa publicitaria entre programas. El presentador da paso al siguiente. Avance o next coming. Publimosca junto al logo. Créditos en crawl. Pantalla compartida. Cortinillas con cuenta atrás. Escalonamiento de edades: programas seguidos para un target parecido.</p>
+      <p class="note" style="margin-top:8px">Lead-in: programar en el access para arrastrar audiencia. Lead-out: recoger la audiencia del programa anterior.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Práctica de audimetría</span>
+      <h3>Rejilla comparativa de cadenas</h3>
+      <div id="rejilla"><div style="display:flex;gap:10px;align-items:center;margin:6px 0;font-size:14px"><i style="flex:none;width:34px;height:16px;border-radius:4px;background:#3b82d6;border:1px solid var(--line)"></i>Canal líder en ese cuarto de hora</div><div style="display:flex;gap:10px;align-items:center;margin:6px 0;font-size:14px"><i style="flex:none;width:34px;height:16px;border-radius:4px;background:#e0453a;border:1px solid var(--line)"></i>Más de un 25 % por debajo</div><div style="display:flex;gap:10px;align-items:center;margin:6px 0;font-size:14px"><i style="flex:none;width:34px;height:16px;border-radius:4px;background:#f4b3aa;border:1px solid var(--line)"></i>Entre 0 y 25 % por debajo</div><div style="display:flex;gap:10px;align-items:center;margin:6px 0;font-size:14px"><i style="flex:none;width:34px;height:16px;border-radius:4px;background:#2f8f46;border:1px solid var(--line)"></i>Más de un 25 % por encima</div><div style="display:flex;gap:10px;align-items:center;margin:6px 0;font-size:14px"><i style="flex:none;width:34px;height:16px;border-radius:4px;background:#a8d46f;border:1px solid var(--line)"></i>Entre 0 y 25 % por encima</div><div style="display:flex;gap:10px;align-items:center;margin:6px 0;font-size:14px"><i style="flex:none;width:34px;height:16px;border-radius:4px;background:#ffffff;border:1px solid var(--line)"></i>Cumple con la media</div></div>
+      <p class="note">Comparado con el share medio del canal en la temporada, por cuartos de hora.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:34px">Serialidad</h3>
+  <div class="grid">
+    <div class="card"><h3>Dos tipos</h3><p>Capítulos en citas fijas <b>diarias</b> o <b>semanales</b>. La repetición favorece el recuerdo y crea un patrón reconocible. También existe en streaming.</p></div>
+    <div class="card"><h3>Crear hábito</h3><p>Hay que crear un hábito audiovisual, como poner la tele al llegar a casa o al comer. El time-shifting lo hace más difícil.</p></div>
+    <div class="card"><h3>Si un programa no funciona</h3><p>1. Cambios internos según estudios cualitativos (focus groups). 2. Cambios en la parrilla. 3. Cancelación.</p></div>
+  </div>
+</div></section>
+
+<!-- TEMATICOS -->
+<section class="band" id="tematicos"><div class="wrap">
+  <h2>Canales temáticos</h2>
+  <p class="lead">Responden a la segmentación de la oferta: contenido especializado, marca muy definida, target específico y multidifusión. En ellos predomina la producción ajena.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Tipos de canal</span><h3>Generalista</h3><p>Todo tipo de contenidos para todo tipo de público.</p></div>
+    <div class="card"><span class="tag">Tipos de canal</span><h3>Minoritario</h3><p>Todo tipo de contenidos para targets específicos.</p></div>
+    <div class="card"><span class="tag">Tipos de canal</span><h3>Temático</h3><p>Contenido especializado para un target específico. Ojo: dentro de la temática puede haber géneros y formatos variados.</p></div>
+  </div>
+
+  <div class="two" style="margin-top:22px">
+    <div class="card">
+      <span class="tag">Esquema de programación</span>
+      <h3>Multidifusión en escalera</h3>
+      <div class="scroll"><div class="pgrid" id="escalera" style="min-width:400px"><span class="h"></span><span class="h">L</span><span class="h">M</span><span class="h">X</span><span class="h">J</span><span class="h">V</span><span class="h">S</span><span class="h">D</span><span class="h">11:00</span><span class="d">…</span><span class="x">Ep. 1</span><span class="x">Ep. 2</span><span class="x">Ep. 3</span><span class="x">Ep. 4</span><span class="x">Ep. 5</span><span class="x">Ep. 6</span><span class="h">16:00</span><span class="d">…</span><span class="d">…</span><span class="f">Ep. 1</span><span class="f">Ep. 2</span><span class="f">Ep. 3</span><span class="f">Ep. 4</span><span class="f">Ep. 5</span><span class="h">19:00</span><span class="d">…</span><span class="d">…</span><span class="d">…</span><span class="d">…</span><span class="d">…</span><span class="d">…</span><span class="d">…</span><span class="h">22:00</span><span class="n">Ep. 1</span><span class="n">Ep. 2</span><span class="n">Ep. 3</span><span class="n">Ep. 4</span><span class="n">Ep. 5</span><span class="n">Ep. 6</span><span class="n">Ep. 7</span></div></div>
+      <p style="margin-top:10px">Se repite el contenido siguiendo una secuencia lógica: lo del prime time vuelve otros días a otras horas. Nunca a la misma hora ni varias veces el mismo día, para que no parezca repetitivo.</p>
+      <p class="note">Ejemplo inventado. Transmission day: la primera emisión y su repetición en menos de 24 h cuentan como un único pase.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Esquema de programación</span>
+      <h3>Hot clock</h3>
+      <svg class="mini" viewBox="0 0 300 190" role="img" aria-label="Reloj de una hora dividido en bloques que se repiten">
+        <circle cx="150" cy="95" r="70" fill="none" stroke="var(--line)" stroke-width="26"></circle>
+        <circle cx="150" cy="95" r="70" fill="none" stroke="var(--red)" stroke-width="26" stroke-dasharray="110 330" transform="rotate(-90 150 95)"></circle>
+        <circle cx="150" cy="95" r="70" fill="none" stroke="var(--teal)" stroke-width="26" stroke-dasharray="0 110 110 220" transform="rotate(-90 150 95)"></circle>
+        <circle cx="150" cy="95" r="70" fill="none" stroke="var(--ink)" stroke-width="26" stroke-dasharray="0 220 110 110" transform="rotate(-90 150 95)"></circle>
+        <text x="150" y="91" text-anchor="middle" style="fill:var(--ink);font-size:14px">1 hora</text><text x="150" y="108" text-anchor="middle">en bucle</text>
+        <text x="236" y="40">Titulares</text><text x="236" y="160">Deportes</text><text x="16" y="160">Tiempo</text><text x="16" y="40">Reportaje</text>
+      </svg>
+      <p>Una estructura de duración fija que se repite en bucle, renovando poco a poco los contenidos. Es lo contrario de la parrilla lineal. Ej.: canales de noticias y musicales.</p>
+      <p class="note">Ejemplo inventado.</p>
+    </div>
+  </div>
+
+  <div class="grid" style="margin-top:16px">
+    <div class="card"><span class="tag">Requisitos de la marca</span><h3>Cinco claves</h3><p>Coherente con lo que emite, explicativa (se entiende y se diferencia), sencilla de recordar, original y duradera para no tener que reposicionarla.</p></div>
+    <div class="card"><span class="tag">Canales de pago</span><h3>Bundling</h3><p>Las plataformas de pago empaquetan canales: paquete básico, paquete extendido y canales premium, por los que se paga un extra (ej.: LaLiga). Movistar+ paga al proveedor por cada suscriptor.</p></div>
+    <div class="card"><span class="tag">Películas</span><h3>Contenedor con título fijo</h3><p>Como el cine no es serial, se agrupa bajo un título fijo para crear cita y fidelizar.</p></div>
+  </div>
+</div></section>
+
+<!-- ESTRATEGIAS -->
+<section class="band alt" id="estrategias"><div class="wrap">
+  <h2>Estrategias de programación</h2>
+  <p class="lead">En los bloques, <b>negro</b> es un programa fuerte, <span style="color:var(--mute);font-weight:600">gris</span> uno débil y <span class="k">rojo</span> el programa al que se aplica la estrategia.</p>
+
+  <h3>La contraprogramación</h3>
+  <div class="pair" style="margin-bottom:30px">
+    <div class="card">
+      <span class="tag">Sentido original, EE. UU.</span>
+      <h3>Counterprogramming</h3>
+      <div class="strip"><span class="f">Rival: fútbol<br>público A</span><span class="x">Nosotros: comedia<br>público B</span></div>
+      <p>Programar para una audiencia distinta a la del líder rival. No compiten, se complementan y las dos cadenas suman público.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Uso en España</span>
+      <h3>Stunting + competitive programming</h3>
+      <div class="strip"><span class="f">Rival: público A</span><span class="n">Cambio de última hora: público A</span></div>
+      <p>Lucha frontal por el mismo público con cambios inesperados. Se da sobre todo en prime time. El stunting es la "anti-estrategia": gasta pases, obliga a promocionar de nuevo y rompe la fidelización.</p>
+    </div>
+  </div>
+
+  <h3>De localización: dónde va cada programa</h3>
+  <div class="grid" id="loc"><div class="card"><h3>Blocking</h3><div class="strip"><span class="f">Serial</span><span class="f">Serial</span><span class="f">Serial</span></div><p>Programas parecidos seguidos para formar un bloque de audiencia homogénea. Ej.: seriales en la sobremesa de La 1.</p></div><div class="card"><h3>Dúplex</h3><div class="strip"><span class="n">Episodio 1</span><span class="n">Episodio 2</span></div><p>Dos episodios seguidos. Si el primero es la repetición del anterior al estreno, se llama back to back.</p></div><div class="card"><h3>Lead-in</h3><div class="strip"><span class="x">Acceso</span><span class="f">Estrella prime time</span></div><p>Un programa de acceso acumula público y lo arrastra al siguiente. Corto, para todos y con humor. Ej.: <i>Pasapalabra</i>, <i>El hormiguero</i>.</p></div><div class="card"><h3>Hammock (hamaca)</h3><div class="strip"><span class="f">Fuerte</span><span class="n">Débil o nuevo</span><span class="f">Fuerte</span></div><p>Un programa débil entre dos de éxito para que se le contagie. Si crece, es un vivero y se traslada.</p></div><div class="card"><h3>Tent poling (mástil)</h3><div class="strip"><span class="d">Débil</span><span class="n">Fuerte</span><span class="d">Débil</span></div><p>La inversa: un éxito entre dos débiles. Mejor con programas cortos, porque en los largos el arrastre se diluye.</p></div><div class="card"><h3>Bridging (puenteo)</h3><div class="strip"><span class="n">Nosotros empezamos antes</span><span class="d">Rival</span></div><p>Empezar antes que el rival (de minutos a media hora) para enganchar primero.</p></div><div class="card"><h3>Stripping</h3><div class="strip"><span class="n">L</span><span class="n">M</span><span class="n">X</span><span class="n">J</span><span class="n">V</span></div><p>El mismo programa todos los días a la misma hora. Es la que más fideliza porque se basa en la réplica.</p></div><div class="card"><h3>Checkerboarding</h3><div class="strip"><span class="n">A</span><span class="x">B</span><span class="f">C</span><span class="n">D</span><span class="x">E</span></div><p>Programas distintos cada día a la misma hora, para el mismo target (tira de género). Se usa si no hay producción suficiente. Fideliza menos.</p></div><div class="card"><h3>Golpe y contragolpe</h3><div class="strip"><span class="n">Lunes prime</span><span class="n">Martes prime</span></div><p>La misma serie dos noches seguidas en prime time, buscando un arrastre vertical.</p></div><div class="card"><h3>No man's land</h3><div class="strip"><span class="d">…</span><span class="n">Nicho fijo</span><span class="d">…</span></div><p>Elegir una franja con un target muy definido y crear hábito poco a poco. Ej.: <i>Multicine</i> de Antena 3.</p></div><div class="card"><h3>Acción de flanco</h3><div class="strip"><span class="f">Rival fuerte</span><span class="d">Rival débil ← atacamos</span></div><p>Detectar un punto débil del rival y atacarlo hasta hundirlo y quedarse esa franja.</p></div><div class="card"><h3>Tierra sin descubrir</h3><div class="strip"><span class="d">Franja olvidada</span><span class="n">La descubrimos</span></div><p>Encontrar una franja que nadie cuida y darle valor. Así nació el late show. Hoy casi imposible.</p></div><div class="card"><h3>Programas de bajo coste</h3><div class="strip"><span class="d">Verano</span><span class="d">Repetición</span></div><p>En épocas o franjas de poco consumo, formatos baratos o repeticiones para mejorar la rentabilidad.</p></div><div class="card"><h3>Stunting</h3><div class="strip"><span class="f">Anunciado</span><span class="n">Cambio de última hora</span></div><p>Cambios de última hora para desestabilizar al rival. Se ha usado más de forma defensiva que ofensiva.</p></div></div>
+
+  <h3 style="margin-top:34px">De formato: qué tipo de contenido</h3>
+  <div class="grid" id="fmt"><div class="card"><h3>Special</h3><p>Evento espectacular que rompe la monotonía: galas, Navidad, debates, finales deportivas. Caro, da prestigio, no fideliza.</p></div><div class="card"><h3>Blockbuster</h3><p>Película taquillera de estreno en TV como evento, para ganar share a final de mes o en Navidad.</p></div><div class="card"><h3>Long form</h3><p>Formatos muy largos que acumulan audiencia: maratones, galas benéficas, programas que llegan al late night.</p></div><div class="card"><h3>Loss leader</h3><p>Programa que no será rentable ni muy visto, pero da prestigio y atrae nuevos públicos.</p></div><div class="card"><h3>Warehousing</h3><p>Comprar formatos y contenidos antes que la competencia, a veces solo para que ellos no los tengan.</p></div><div class="card"><h3>Clipping</h3><p>Eliminar huecos entre programas: cortar créditos, crawl, el presentador da paso al siguiente.</p></div><div class="card"><h3>Plaza fuerte</h3><p>Liderazgo indiscutible de una franja con un killer format. Ej.: el primer <i>Operación Triunfo</i>.</p></div><div class="card"><h3>Cordón</h3><p>Programas independientes vendidos como un paquete, como un contenedor. Ej.: <i>Saber vivir</i> dentro del magacín de La 1.</p></div><div class="card"><h3>Autarquía</h3><p>Frente a un rival imbatible, emitir catálogo propio ya amortizado. Barato y defensivo. Ej.: <i>Cine de barrio</i>.</p></div></div>
+
+  <h3 style="margin-top:34px">De caracteres: las personas</h3>
+  <div class="grid" id="car"><div class="card"><h3>Crossover</h3><p>Un personaje o presentador aparece en otro programa para impulsarlo. Tiene que haber cruce entre programas.</p></div><div class="card"><h3>Cameo</h3><p>Aparición puntual de un famoso en una serie. Sin cruce, no es crossover.</p></div><div class="card"><h3>Spin-off</h3><p>Programa nuevo protagonizado por alguien que se hizo popular en otro.</p></div><div class="card"><h3>Cebo</h3><p>Crear expectativas antes del programa: autopromos, sumarios, el presentador anuncia lo que viene (next coming).</p></div><div class="card"><h3>Golpe bajo</h3><p>Ridiculizar al rival. Suele salir al revés y lo hace más popular.</p></div><div class="card"><h3>Cambio de canal</h3><p>Fichar a un presentador, una serie o un formato del rival. Ej.: <i>Pasapalabra</i>, <i>El hormiguero</i>.</p></div></div>
+</div></section>
+
+<!-- EFECTOS -->
+<section class="band" id="efectos"><div class="wrap">
+  <h2>Efectos de programación</h2>
+  <p class="lead">Son las consecuencias de aplicar las estrategias. Van en tres parejas.</p>
+  <div class="grid" id="eff"><div class="card"><span class="tag">Pareja 1</span><h3>Pinza</h3><svg class="mini" viewBox="0 0 240 100" aria-hidden="true"><line x1="10" y1="90" x2="230" y2="90" stroke="var(--line)" stroke-width="2"></line><rect x="20" y="20" width="30" height="70" rx="3" fill="var(--ink)"></rect><rect x="62" y="30" width="30" height="60" rx="3" fill="var(--ink)"></rect><rect x="104" y="78" width="30" height="12" rx="3" fill="var(--red)"></rect><text x="140" y="70">la tercera no entra</text></svg><p>Dos opciones se reparten casi todo el mercado y una tercera no puede crecer. Solución: un contenido completamente alternativo.</p></div><div class="card"><span class="tag">Pareja 1</span><h3>Lazo</h3><svg class="mini" viewBox="0 0 240 100" aria-hidden="true"><line x1="10" y1="90" x2="230" y2="90" stroke="var(--line)" stroke-width="2"></line><path d="M10 40 C40 40 50 70 70 70 S100 40 130 40 S160 70 180 70 S210 40 230 40" fill="none" stroke="var(--red)" stroke-width="3"></path><path d="M10 70 C40 70 50 40 70 40 S100 70 130 70 S160 40 180 40 S210 70 230 70" fill="none" stroke="var(--teal)" stroke-width="3"></path><text x="52" y="22">pausas publicitarias</text></svg><p>Dos rivales con el mismo producto o target. El público ve el preferido pero se cambia al otro en cada pausa: las curvas se cruzan.</p></div><div class="card"><span class="tag">Pareja 2</span><h3>Arrastre</h3><svg class="mini" viewBox="0 0 240 100" aria-hidden="true"><line x1="10" y1="90" x2="230" y2="90" stroke="var(--line)" stroke-width="2"></line><path d="M10 80 L110 30" stroke="var(--ink)" stroke-width="3" fill="none"></path><path d="M118 32 L230 40" stroke="var(--red)" stroke-width="3" fill="none"></path><line x1="114" y1="15" x2="114" y2="90" stroke="var(--line)" stroke-dasharray="3"></line><text x="20" y="22">líder</text><text x="140" y="22" style="fill:var(--red)">el siguiente</text></svg><p>El líder acumula audiencia hasta el final y la pasa al programa siguiente, que sale "en la pole".</p></div><div class="card"><span class="tag">Pareja 2</span><h3>Antesala</h3><svg class="mini" viewBox="0 0 240 100" aria-hidden="true"><line x1="10" y1="90" x2="230" y2="90" stroke="var(--line)" stroke-width="2"></line><path d="M10 75 L80 72 C95 70 100 40 112 30" stroke="var(--red)" stroke-width="3" fill="none"></path><path d="M118 28 L230 25" stroke="var(--ink)" stroke-width="3" fill="none"></path><line x1="114" y1="15" x2="114" y2="90" stroke="var(--line)" stroke-dasharray="3"></line><text x="18" y="60" style="fill:var(--red)">el anterior</text><text x="150" y="18">líder</text></svg><p>El programa anterior al líder sube en su último tramo porque la gente ya sintoniza esperando el éxito.</p></div><div class="card"><span class="tag">Pareja 3</span><h3>Euforia</h3><svg class="mini" viewBox="0 0 240 100" aria-hidden="true"><line x1="10" y1="90" x2="230" y2="90" stroke="var(--line)" stroke-width="2"></line><rect x="20" y="60" width="30" height="30" rx="3" fill="var(--weak)"></rect><rect x="62" y="35" width="30" height="55" rx="3" fill="var(--teal)"></rect><rect x="104" y="50" width="30" height="40" rx="3" fill="var(--weak)"></rect><rect x="146" y="25" width="30" height="65" rx="3" fill="var(--teal)"></rect><rect x="188" y="45" width="30" height="45" rx="3" fill="var(--weak)"></rect><path d="M20 50 L230 12" stroke="var(--teal)" stroke-width="2" stroke-dasharray="4"></path></svg><p>Un formato de éxito se reparte por toda la parrilla (galas, debates, resúmenes) y sube toda la oferta del canal.</p></div><div class="card"><span class="tag">Pareja 3</span><h3>Dominó</h3><svg class="mini" viewBox="0 0 240 100" aria-hidden="true"><line x1="10" y1="90" x2="230" y2="90" stroke="var(--line)" stroke-width="2"></line><rect x="20" y="25" width="30" height="65" rx="3" fill="var(--weak)"></rect><rect x="62" y="45" width="30" height="45" rx="3" fill="var(--red)"></rect><rect x="104" y="55" width="30" height="35" rx="3" fill="var(--weak)"></rect><rect x="146" y="65" width="30" height="25" rx="3" fill="var(--red)"></rect><rect x="188" y="75" width="30" height="15" rx="3" fill="var(--weak)"></rect><path d="M20 22 L230 78" stroke="var(--red)" stroke-width="2" stroke-dasharray="4"></path></svg><p>El fracaso también se contagia, sobre todo al programa siguiente. Muy marcado en los reality games repartidos por la parrilla.</p></div></div>
+</div></section>
+
+<!-- STREAMING -->
+<section class="band" id="streaming"><div class="wrap">
+  <h2>Gestión no lineal en streaming</h2>
+  <p class="lead">TV conectada: la convergencia de TV e internet crea un modelo online e interactivo, con consumo personalizado o al menos a la carta. Se apoya en la experiencia, la TV multiplataforma y los contenidos transmedia (IP).</p>
+  <div class="two">
+    <div class="card">
+      <span class="tag">Estrategias de producción</span>
+      <div class="flow"><div class="d"><b>Diferente contenido</b></div><div class="x"><b>Mismo contenido adaptado</b>Ej.: en vertical.</div><div class="f"><b>Mismo contenido y formato</b>Acompañado de algo más.</div></div>
+    </div>
+    <div class="card">
+      <span class="tag">Estrategias de distribución</span>
+      <div class="flow"><div class="n"><b>Live streaming</b>TV lineal online.</div><div class="x"><b>VOD y catch up</b>TV no lineal online. Catch up: 7 días tras la emisión.</div><div class="d"><b>Descarga</b>TV no lineal offline.</div></div>
+    </div>
+  </div>
+
+  <h3 style="margin-top:30px">Cómo se organiza una plataforma</h3>
+  <div class="flow">
+    <div class="n"><b>Portada</b>Lo de más producción, lo más nuevo, lo más visto y lo exclusivo.</div>
+    <div class="x"><b>Personalización</b>Activa: playlists del usuario. Pasiva: recomendaciones con IA según lo visto y los favoritos.</div>
+    <div class="d"><b>Resto del catálogo</b>Por temáticas, géneros, orden alfabético u origen. Más buscadores y EPG.</div>
+  </div>
+  <p class="note">Cómo se cataloga afecta a la accesibilidad y visibilidad de cada contenido. Muchas estrategias lineales se aplican igual: special, dúplex, blocking (catalogar en temáticas), cebo (resumen del capítulo anterior), crossover, spin-off.</p>
+
+  <div class="grid" style="margin-top:16px">
+    <div class="card"><span class="tag">Estrategia de estrenos</span><h3>Serialidad</h3><p>Temporada completa de golpe, o capítulos semanales o diarios.</p></div>
+    <div class="card"><span class="tag">Estrategia de estrenos</span><h3>Modalidad de suscripción</h3><p>Pago sin publicidad, pago con publicidad, o gratis con publicidad con o sin registro. Es discriminación de precios.</p></div>
+    <div class="card"><span class="tag">Modelo de negocio</span><h3>FAST</h3><p>Free Ad-supported Streaming Television: solo publicidad. Canales lineales en streaming y bajo demanda.</p></div>
+    <div class="card"><span class="tag">Modelo de negocio</span><h3>Del contenido al acceso</h3><p>Se pasa al negocio de acceso y servicios de valor añadido, como el periodo de prueba gratis. Financiación: publicidad, suscripción o mixta.</p></div>
+    <div class="card"><span class="tag">MCN</span><h3>Multichannel Network</h3><p>Intermediarios que agregan un gran catálogo de canales online y gestionan el talento de los creadores. Pueden ser plataformas online u operadores de TV.</p></div>
+    <div class="card"><span class="tag">TV apps</span><h3>Relación con la audiencia</h3><p>Potencian la accesibilidad y un contacto más cercano con el público.</p></div>
+  </div>
+</div></section>
+
+<!-- CONTENIDOS -->
+<section class="band alt" id="contenidos"><div class="wrap">
+  <h2>Valor estratégico de los tipos de contenidos</h2>
+  <p class="lead">Los géneros se mezclan (hibridación), pero cada uno crea un pacto con el público: espera un tipo de contenido según el género. Cada uno encaja mejor en una franja según presupuesto, público y fidelización.</p>
+  <div class="strip" style="margin-bottom:20px"><span class="n">Ficción<br>recreación dramática</span><span class="x">Entretenimiento</span><span class="f">Información</span><span class="d">Deporte</span><span class="d">Documental</span></div>
+  <div class="scroll"><table class="stack" id="gen">
+    <thead><tr><th>Género</th><th>Definición</th><th>Franja y cadencia</th><th>Valor para el programador</th></tr></thead>
+    <tbody><tr><td data-l="Género"><b>Serial (soap opera y telenovela)</b></td><td data-l="Definición">Historia larga en capítulos abiertos de 25 a 40 min. Producción seriada, barata, sobre todo en plató.</td><td data-l="Franja y cadencia">Day time diario en horizontal (en Latinoamérica también prime time)</td><td data-l="Valor para el programador">Gran fidelización por identificación con la protagonista. Lo que pasa se recuerda al día siguiente.</td></tr><tr><td data-l="Género"><b>Película</b></td><td data-l="Definición">Cine hecho para la gran pantalla. 90 a 120 min.</td><td data-l="Franja y cadencia">Blockbusters en prime time de temporada alta, el resto según su serie (A, B, C)</td><td data-l="Valor para el programador">Da prestigio y no caduca, pero no fideliza: se crean contenedores con título fijo. Derechos caros, en paquetes por pases.</td></tr><tr><td data-l="Género"><b>TV movie o telefilme</b></td><td data-l="Definición">Película hecha para TV, ritmo pensado para las pausas. Unos 90 min.</td><td data-l="Franja y cadencia">Ajena: day time. Propia: prime time</td><td data-l="Valor para el programador">Tampoco fideliza: contenedores como <i>Multicine</i>. La antología agrupa telefilmes con un tema común.</td></tr><tr><td data-l="Género"><b>Miniserie</b></td><td data-l="Definición">De 2 a 4 capítulos (nunca más de 7 u 8) de 60 a 90 min, con actores de prestigio y a menudo adaptaciones.</td><td data-l="Franja y cadencia">Propia: prime time como evento. Ajena: day time</td><td data-l="Valor para el programador">Rompe la monotonía, pero fideliza poco tiempo. Semanal, golpe y contragolpe o dúplex.</td></tr><tr><td data-l="Género"><b>Serie dramática y dramedia</b></td><td data-l="Definición">Mismos personajes y ambientes, episodios abiertos o cerrados. El dramedia español mezcla drama y comedia y dura más (hoy en torno a 1 hora).</td><td data-l="Franja y cadencia">Semanal en prime time</td><td data-l="Valor para el programador">Gran fidelización, pero si fracasa con capítulos abiertos pesa mucho.</td></tr><tr><td data-l="Género"><b>Sitcom</b></td><td data-l="Definición">Comedia de situación: personajes estereotipados, pocos decorados, risas enlatadas, capítulos de 30 min cerrados.</td><td data-l="Franja y cadencia">EE. UU.: access, para hacer lead-in. España: prime time semanal de 45 a 90 min</td><td data-l="Valor para el programador">En España se vuelve producto estrella con protagonismo coral. La shortcom mezcla sitcom y sketches (<i>Camera café</i>).</td></tr><tr><td data-l="Género"><b>Concurso</b></td><td data-l="Definición">Prueba con premio. Quiz show (preguntas), game show (habilidad o azar) o mixto.</td><td data-l="Franja y cadencia">Day time en strip de 30-60 min. Prime time semanal de 120-190 min</td><td data-l="Valor para el programador">Flexible y camaleónico, barato y seriado. Ideal para el access y el lead-in.</td></tr><tr><td data-l="Género"><b>Humor</b></td><td data-l="Definición">Presenta la realidad por su lado cómico: sketches, parodias, monólogos, magacín de humor.</td><td data-l="Franja y cadencia">Prime time o sobremesa, de 30 a 90 min</td><td data-l="Valor para el programador">Muy ligado a la cultura local: los formatos extranjeros hay que adaptarlos mucho.</td></tr><tr><td data-l="Género"><b>Divulgativo (lifestyle)</b></td><td data-l="Definición">Explica conocimientos especializados con lenguaje sencillo. Importa el conductor experto.</td><td data-l="Franja y cadencia">Day time diario o late night semanal, de 20 a 90 min</td><td data-l="Valor para el programador">Despierta interés y anima a practicar actividades. Casi nunca en prime time.</td></tr><tr><td data-l="Género"><b>Gran formato (variedades)</b></td><td data-l="Definición">Show en plató con público, presentador estrella y muchos contenidos. Puede pasar de 3 horas.</td><td data-l="Franja y cadencia">Prime time y late night semanal</td><td data-l="Valor para el programador">Espectacular y caro. La versión renovada es el programa puente diario (<i>El hormiguero</i>).</td></tr><tr><td data-l="Género"><b>Reality show</b></td><td data-l="Definición">Convierte hechos reales en espectáculo: docudrama, court show, vídeos enlatados.</td><td data-l="Franja y cadencia">Late night y prime time semanal, también day time</td><td data-l="Valor para el programador">Se mezcla con todo. Tras los 90 se dividió en reality duro y blanco. El dating show está a medio camino con el talk.</td></tr><tr><td data-l="Género"><b>Talk show</b></td><td data-l="Definición">La conversación es lo central: entrevista, debate, coloquio, tertulia, testimonios.</td><td data-l="Franja y cadencia">Day time diario, prime time y late night semanal</td><td data-l="Valor para el programador">Barato, flexible y camaleónico. Clave el presentador y el casting de invitados.</td></tr><tr><td data-l="Género"><b>Late show</b></td><td data-l="Definición">Talk show de medianoche con humor, actualidad y entrevistas, alrededor de un showman.</td><td data-l="Franja y cadencia">Late night, de 60 a 120 min</td><td data-l="Valor para el programador">Creó una franja nueva en España (tierra sin descubrir), alargando el consumo hasta las 2:30.</td></tr><tr><td data-l="Género"><b>Docu show</b></td><td data-l="Definición">Reality más técnicas documentales: un acontecimiento creado para grabarlo, con casting. Reality game, talent, coaching.</td><td data-l="Franja y cadencia">Gala en prime time más contenidos por toda la parrilla</td><td data-l="Valor para el programador">Explotación intensiva: efecto euforia o dominó, autarquía, merchandising.</td></tr><tr><td data-l="Género"><b>Docuserie</b></td><td data-l="Definición">Capítulos sobre la vida real de personas en su entorno, sin pruebas ni actores.</td><td data-l="Franja y cadencia">Semanal en prime time, menos de 60 min, diferido</td><td data-l="Valor para el programador">El guion definitivo es el de edición. Variante: coaching (<i>Supernanny</i>).</td></tr><tr><td data-l="Género"><b>Magacín</b></td><td data-l="Definición">Programa ómnibus con secciones variadas en bloques, cercano a la actualidad.</td><td data-l="Franja y cadencia">Day time diario, de 100 a 190 min, en directo</td><td data-l="Valor para el programador">Elástico: sirve para ajustar la parrilla al horario previsto.</td></tr><tr><td data-l="Género"><b>Musical</b></td><td data-l="Definición">La música es el contenido principal: conciertos, videoclips, talent shows.</td><td data-l="Franja y cadencia">Semanal, en canales minoritarios o franjas flojas</td><td data-l="Valor para el programador">Pocos programas puros. Se mezcla con concurso o docu show (<i>Operación Triunfo</i>).</td></tr><tr><td data-l="Género"><b>Infantil</b></td><td data-l="Definición">Contenedor o series de animación para niños.</td><td data-l="Franja y cadencia">Mañanas, fines de semana y vacaciones</td><td data-l="Valor para el programador">Público fiel y muy estacional. El merchandising puede pesar más que la emisión.</td></tr><tr><td data-l="Género"><b>Informativo</b></td><td data-l="Definición">Noticias con gancho (infotainment) sin perder rigor.</td><td data-l="Franja y cadencia">Diario de lunes a domingo, en stripping</td><td data-l="Valor para el programador">Espina dorsal de la parrilla y de la imagen del canal. Hace de lead-in del prime time. Puntualidad obligatoria.</td></tr><tr><td data-l="Género"><b>Documental</b></td><td data-l="Definición">Divulga conocimientos imperecederos de forma audiovisual.</td><td data-l="Franja y cadencia">Canales temáticos y franjas de poco consumo, en contenedores</td><td data-l="Valor para el programador">Las grandes series (BBC, National Geographic) son una marca en sí mismas y dan prestigio.</td></tr><tr><td data-l="Género"><b>Deporte</b></td><td data-l="Definición">Retransmisiones en directo de gran convocatoria.</td><td data-l="Franja y cadencia">Citas fijas o especiales</td><td data-l="Valor para el programador">Mucha audiencia e imagen de marca, pero derechos carísimos. Necesita planes alternativos por prórrogas.</td></tr><tr><td data-l="Género"><b>Media events</b></td><td data-l="Definición">Grandes acontecimientos en directo: imprevistos, planificados fuera de la TV o creados por la TV.</td><td data-l="Franja y cadencia">Rompen la programación</td><td data-l="Valor para el programador">Gran convocatoria y coste. Las públicas suelen dar la señal a otros por pool.</td></tr></tbody>
+  </table></div>
+
+  <h3 style="margin-top:34px">Parejas que se confunden</h3>
+  <div class="grid" id="pairs"><div class="card"><h3>Soap opera</h3><p>Origen EE. UU. y radio, patrocinada por marcas de limpieza. Serial abierto: no se sabe cuántos capítulos tendrá (<i>Dallas</i>).</p><p class="vs">frente a</p><h3>Telenovela</h3><p>Origen Latinoamérica. Serial cerrado con final previsto, unos 150 capítulos y menor presupuesto (<i>Betty, la fea</i>).</p></div><div class="card"><h3>Docu show</h3><p>Se crea un acontecimiento con personas elegidas por casting y sometidas a pruebas (<i>Pekín Express</i>).</p><p class="vs">frente a</p><h3>Docuserie</h3><p>Se graba a personas en su entorno habitual, con más realidad y menos espectáculo (<i>Callejeros</i>).</p></div><div class="card"><h3>Docuserie</h3><p>Los propios protagonistas "recrean" su vida.</p><p class="vs">frente a</p><h3>Docudrama</h3><p>Actores reconstruyen hechos reales.</p></div><div class="card"><h3>Magacín</h3><p>Day time, más barato, menos espectacular y más cercano a la actualidad.</p><p class="vs">frente a</p><h3>Gran formato</h3><p>Prime time, más caro y espectacular, con un showman.</p></div><div class="card"><h3>Debate</h3><p>Hay controversia entre posturas opuestas, en escenografía en "U".</p><p class="vs">frente a</p><h3>Coloquio</h3><p>Se valora la pluralidad de opiniones, sin necesidad de acuerdo ni controversia.</p></div><div class="card"><h3>Sitcom EE. UU.</h3><p>30 min, access, protagonista estrella, para hacer lead-in.</p><p class="vs">frente a</p><h3>Sitcom España</h3><p>45 a 90 min, prime time semanal, costumbrista y cada vez más coral.</p></div></div>
+</div></section>
+
+<!-- DIGITAL -->
+<section class="band" id="digital"><div class="wrap">
+  <h2>Gestión de canales digitales</h2>
+  <p class="lead">Sesión del invitado Christian Adriaensen (Webedia), sobre YouTube y redes sociales.</p>
+  <div class="two">
+    <div class="card">
+      <span class="tag">Gestión de contenidos en redes</span>
+      <h3>Un ciclo de cuatro pasos</h3>
+      <svg class="mini" viewBox="0 0 320 200" role="img" aria-label="Ciclo: planificar, crear, publicar, supervisar y analizar">
+        <circle cx="160" cy="100" r="62" fill="none" stroke="var(--line)" stroke-width="3"></circle>
+        <path d="M200 52 A62 62 0 0 1 222 92" fill="none" stroke="var(--red)" stroke-width="3" marker-end="url(#ah)"></path>
+        <path d="M212 140 A62 62 0 0 1 170 162" fill="none" stroke="var(--red)" stroke-width="3" marker-end="url(#ah)"></path>
+        <path d="M118 148 A62 62 0 0 1 98 108" fill="none" stroke="var(--red)" stroke-width="3" marker-end="url(#ah)"></path>
+        <path d="M108 62 A62 62 0 0 1 150 38" fill="none" stroke="var(--red)" stroke-width="3" marker-end="url(#ah)"></path>
+        <defs><marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--red)"></path></marker></defs>
+        <text x="160" y="26" text-anchor="middle" style="fill:var(--ink);font-size:13px">1 Planificar</text>
+        <text x="238" y="120" style="fill:var(--ink);font-size:13px">2 Crear</text>
+        <text x="160" y="190" text-anchor="middle" style="fill:var(--ink);font-size:13px">3 Publicar</text>
+        <text x="8" y="96" style="fill:var(--ink);font-size:13px">4 Supervisar</text>
+        <text x="8" y="112" style="fill:var(--ink);font-size:13px">y analizar</text>
+      </svg>
+      <p>Sirve para cumplir objetivos y se ajusta según los datos. No solo promociona productos: fortalece la marca, crea relación con los seguidores y responde a sus intereses.</p>
+    </div>
+    <div class="card">
+      <span class="tag">Contenido evergreen</span>
+      <h3>Relevancia a lo largo del tiempo</h3>
+      <svg class="mini" viewBox="0 0 320 170" role="img" aria-label="El contenido evergreen se mantiene, el coyuntural cae">
+        <line x1="30" y1="140" x2="310" y2="140" stroke="var(--line)" stroke-width="2"></line><line x1="30" y1="10" x2="30" y2="140" stroke="var(--line)" stroke-width="2"></line>
+        <path d="M30 70 C90 60 200 64 305 58" fill="none" stroke="var(--teal)" stroke-width="4"></path>
+        <path d="M30 120 C55 10 80 20 105 110 C130 135 200 136 305 137" fill="none" stroke="var(--red)" stroke-width="4"></path>
+        <text x="200" y="50" style="fill:var(--teal)">Evergreen</text><text x="96" y="40" style="fill:var(--red)">Coyuntural</text>
+        <text x="270" y="158">tiempo</text><text x="36" y="20">relevancia</text>
+      </svg>
+      <p>El evergreen sigue siendo relevante, útil y atractivo sin importar cuándo se publicó, y por eso monetiza más. El coyuntural tiene un pico y desaparece.</p>
+      <p class="formula" style="margin-top:10px">Éxito = evergreen + bien acompañado (agencias) + suerte</p>
+    </div>
+  </div>
+  <div class="grid" style="margin-top:16px">
+    <div class="card"><span class="tag">Digital frente a TV</span><h3>Dos diferencias</h3><p><b>Inmediatez:</b> si un vídeo funciona mal, se puede corregir ya. <b>Presupuesto ajustado:</b> cámara más buen storytelling puede dar un vídeo viral.</p></div>
+    <div class="card"><span class="tag">Psicología del algoritmo</span><h3>Cambia "algoritmo" por "gente"</h3><p>"El algoritmo no enseña mi vídeo" significa que la gente no hace clic. "Mata mi retención" significa que la gente se va al minuto.</p></div>
+    <div class="card"><span class="tag">Formato nuevo</span><h3>Microdramas</h3><p>Series de ficción en vertical (9:16) para el móvil, con episodios de 1 a 2 minutos y tramas muy rápidas.</p></div>
+    <div class="card"><span class="tag">YouTube</span><h3>Tendencias</h3><p>Llega a la TV ("netflixicación"), cuenta visualizaciones desde el primer frame, permite pistas de audio en otros idiomas y A/B testing de títulos y miniaturas. Buscar <i>outliers</i>: los vídeos con más éxito de un tema.</p></div>
+    <div class="card"><span class="tag">Criterio</span><h3>Qué te diferencia de la IA</h3><p>Consumir fijándote en cada detalle, especializarte, tener opinión, saber decir que no, hablar con gente real y arriesgar con un canal propio.</p></div>
+  </div>
+  <h3 style="margin-top:28px">Plataformas</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Plataforma</th><th>Monetización</th><th>Métrica clave</th><th>Atención al creador</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Plataforma">YouTube</td><td data-l="Monetización">Monetiza</td><td data-l="Métrica clave">CTR y % de tiempo visto</td><td data-l="Atención al creador">Contacto con Google</td></tr>
+      <tr><td data-l="Plataforma">Facebook</td><td data-l="Monetización">Monetiza mal</td><td data-l="Métrica clave">Visitas</td><td data-l="Atención al creador">Buena</td></tr>
+      <tr><td data-l="Plataforma">Instagram</td><td data-l="Monetización">Suscripciones (y en EE. UU.)</td><td data-l="Métrica clave">Impresiones en posts y reels</td><td data-l="Atención al creador">Mala</td></tr>
+      <tr><td data-l="Plataforma">TikTok</td><td data-l="Monetización">Directos</td><td data-l="Métrica clave">Views</td><td data-l="Atención al creador">Mala</td></tr>
+      <tr><td data-l="Plataforma">Twitch</td><td data-l="Monetización">Subs, bits</td><td data-l="Métrica clave">Directo</td><td data-l="Atención al creador">Buen contacto. Ya no es monopolio (rival: Kick)</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+
+</body></html>
